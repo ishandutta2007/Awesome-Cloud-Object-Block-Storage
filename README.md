@@ -137,9 +137,10 @@ Contributions are welcome! Please follow these guidelines when adding tools:
 
 ## 💖 Support
 
-If this curated directory saved you time or helped you architect a resilient cloud storage stack:
+Thank you for exploring **Awesome Cloud Object & Block Storage**! 🙏 If this curated directory saved you time or helped you architect a resilient cloud storage stack:
+
 - ⭐ **Star** this repository to help others discover it!
 - 🍴 **Fork** it to customize your own infrastructure reference.
 - 📢 **Share** it with your DevOps, SRE, and Cloud Architecture teams.
 - 👤 **Follow** [@ishandutta2007](https://github.com/ishandutta2007) on GitHub for more curated open-source directories.
-- 💖 **Sponsor** ongoing open-source curation via GitHub Sponsors.
+- ☕ **Buy a coffee / Sponsor** ongoing open-source curation via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
